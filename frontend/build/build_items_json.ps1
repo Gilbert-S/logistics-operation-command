@@ -349,6 +349,7 @@ $SortedItems.BannerTW.ItemCategory = "EItemCategory::Utility"
 $SortedItems.ReservePower.ItemCategory = $null
 $SortedItems.Excavation.ItemCategory = $null
 $SortedItems.UnexplodedOrdnance.ItemCategory = $null
+$SortedItems.Shovel.DisplayName = "Shomvel"
 
 
 
