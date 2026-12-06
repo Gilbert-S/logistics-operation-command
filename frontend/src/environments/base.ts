@@ -34,6 +34,12 @@ export const baseSettings = {
       name: "UI Label Icons Mod",
       url: "https://sentsu.itch.io/foxhole-ui-label-icons",
     },
+
+    {
+      key: "NewIcons_Redux",
+      name: "NewIcons (Redux)",
+      url: "https://mreboy.itch.io/newicons-redux",
+    },
   ],
 
   availableMapMods: [

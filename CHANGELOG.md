@@ -24,6 +24,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - obsolete spartan overlay monkey-patch
 
+### Added
+- "NewIcons Redux" icon mod
+
 
 
 ## [1.4.1] - 2026-10-24
