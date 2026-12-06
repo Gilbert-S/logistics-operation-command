@@ -105,6 +105,8 @@ export const SubtypeIcons: Record<string, string> = {
   MortarAmmo: "War/Content/Textures/UI/ItemIcons/SubtypeHEIcon",
 
   AmmoUniformW: "War/Content/Textures/UI/ItemIcons/SubtypeAmmoIcon",
+  ArmourMedicUniformC: "War/Content/Textures/UI/ItemIcons/SubtypeArmourIcon",
+  ArmourMedicUniformW: "War/Content/Textures/UI/ItemIcons/SubtypeArmourIcon",
   ArmourUniformC: "War/Content/Textures/UI/ItemIcons/SubtypeArmourIcon",
   ArmourUniformW: "War/Content/Textures/UI/ItemIcons/SubtypeArmourIcon",
   EngineerUniformC: "War/Content/Textures/UI/ItemIcons/SubtypeEngineerIcon",

@@ -9,7 +9,7 @@ $SETTINGS = @{
 
   # Download fresh copy or use existing CUE4Parse CLI binary | false = use existing
   "DownloadCUE4Parse" = $true
-  "CUE4ParseVersionTag" = "cli-0.1.9"
+  "CUE4ParseVersionTag" = "cli-0.2.0"
 
   # extract info files & overwrite existing files | false = use existing
   "ExtractInfoFromPAK" = $true
@@ -59,9 +59,11 @@ if($SETTINGS.ExtractInfoFromPAK)
     -p "War/Content/Blueprints/Data/BPItemDynamicData.uasset" `
     -p "War/Content/Blueprints/Structures/Banners/BPBannerTCPickup.uasset" `
     -p "War/Content/Blueprints/Structures/Banners/BPBannerTWPickup.uasset" `
+    -p "War/Content/Blueprints/Vehicles/BattleTanks/BattleTankAAC/BPBattleTankAAAmmoPickup.uasset"
 
   Move-Item -Path "artifacts\War\Content\Blueprints\Structures\Banners\BPBannerTCPickup.json" -Destination "artifacts\War\Content\Blueprints\ItemPickups\" -Force
   Move-Item -Path "artifacts\War\Content\Blueprints\Structures\Banners\BPBannerTWPickup.json" -Destination "artifacts\War\Content\Blueprints\ItemPickups\" -Force
+  Move-Item -Path "artifacts\War\Content\Blueprints\Vehicles\BattleTanks\BattleTankAAC\BPBattleTankAAAmmoPickup.json" -Destination "artifacts\War\Content\Blueprints\ItemPickups\" -Force
 
   Write-Host "-----------------------"
   Write-Host ""
@@ -176,6 +178,8 @@ $manualOrderedCodenames = @(
   "ATRifleTC",
   "ATRifleW",
   "ATRifleAmmo",
+  "ATRPGUtilityW",
+  "ATRocketAmmo",
   "ATRPGC",
   "ATRPGHeavyC",
   "ATRPGHeavyW",
@@ -200,17 +204,22 @@ $manualOrderedCodenames = @(
   "MortarAmmoFL",
   "MortarAmmoSH",
   "MortarAmmo",
+  "MortarAT",
+  "MortarAmmoAT",
   "ATGrenadeW",
   "ATLaunchedGrenadeW",
   "ATRPGLightC",
+  "ATRPGShortC",
   "HEGrenade",
   "StickyBomb",
   "RPGTW",
   "RpgW",
   "RpgAmmo",
+  "AircraftRocketAmmo",
   "AAAmmo",
   "AircraftAmmo",
   "ATLargeAmmo",
+  "BattleTankAAAmmo",
   "BattleTankAmmo",
   "BomberAmmo",
   "DemolitionRocketAmmo",
@@ -230,6 +239,7 @@ $manualOrderedCodenames = @(
   "WaterWallMaterials",
   "ATAmmo",
   "LightTankAmmo",
+  "MiniDepthChargeAmmo",
   "AirSirenT",
   "BannerTC",
   "BannerTW",
@@ -300,6 +310,8 @@ $manualOrderedCodenames = @(
   "RelicMaterials",
   "Wood",
   "AmmoUniformW",
+  "ArmourMedicUniformC",
+  "ArmourMedicUniformW",
   "ArmourUniformC",
   "ArmourUniformW",
   "EngineerUniformC",
