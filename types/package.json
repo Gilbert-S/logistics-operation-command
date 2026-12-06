@@ -6,7 +6,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@angular/core": "^22.2.3",
+    "@angular/core": "^22.3.0",
     "@loc/jdp": "workspace:*",
     "@types/leaflet": "catalog:"
   }
