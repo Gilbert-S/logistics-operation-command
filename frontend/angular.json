@@ -82,7 +82,8 @@
           "builder": "@angular/build:dev-server",
           "options": {
             "proxyConfig": "proxy.conf.json",
-            "prebundle": false
+            "prebundle": false,
+            "port": 8080
           },
           "configurations": {
             "production": {

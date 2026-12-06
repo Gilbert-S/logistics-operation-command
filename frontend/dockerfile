@@ -32,19 +32,17 @@ RUN pnpm -F frontend build
 FROM dhi.io/caddy:2
 
 ARG BACKEND_SERVICE_NAME=backend
-ARG BASE_URL=https://localhost
-
 
 
 WORKDIR /app
 VOLUME /data
-EXPOSE 80 443
+EXPOSE 8080
 
 
 COPY --from=build /app/frontend/dist/frontend/browser/ ./
 
 COPY <<EOF /etc/caddy/Caddyfile
-${BASE_URL} {
+:8080 {
   encode
 
   @backend path /socket.io/* /auth/*

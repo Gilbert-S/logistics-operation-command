@@ -2,6 +2,10 @@ name: logistics-operation-command
 
 networks:
   loc-network:
+  caddy-network:
+    name: 82dk-caddy_caddy-network
+    external: true
+
 
 volumes:
   loc-frontend-volume:
@@ -36,10 +40,8 @@ services:
         - BACKEND_SERVICE_NAME=backend
         - BASE_URL=${BASE_URL}
     image: loc/frontend
-    ports:
-      - "80:80"
-      - "443:443"
     networks:
       - loc-network
+      - caddy-network
     volumes:
       - loc-frontend-volume:/data

@@ -38,7 +38,8 @@ const adminAc = ac.newRole({
 export const auth = betterAuth({
 
   basePath: "/auth",
-  baseURL: process.env["BASE_URL"]!,
+
+  ipAddress: { trustedProxies: ["127.0.0.1", "172.16.0.0/12", "::1", "fd00::/8"] },
 
   disabledPaths: ["/update-user"],
 
@@ -256,6 +257,7 @@ export const validateSession =
           accountId: accounts[0]!.id,
           userId: session.user.id,
         },
+        headers,
       })
       if (!token || !token.accessToken)
         return {
