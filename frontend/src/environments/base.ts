@@ -4,7 +4,7 @@ export const baseSettings = {
   production: true,
 
   /** used as base url for most images (map tiles, map icons, item icons, ... ) */
-  CDNBaseUrl: "https://cdn.jsdelivr.net/gh/Gilbert-S/qmob-assets@1.2.0/assets",
+  CDNBaseUrl: "https://cdn.jsdelivr.net/gh/Gilbert-S/qmob-assets@1.3.0/assets",
 
 
 

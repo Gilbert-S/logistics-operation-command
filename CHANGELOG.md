@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Shomvel
 - changed network setup and caddy config to cover only internal role and no internet termination & no tls automation (assumes 'external' reverse-proxy)
 - default dev & docker port changed from 4200 and 80 to consistent -> 8080
+- changed CDN to latest asset version
 
 ### Security
 - fixed some dependency vulnerabilities
