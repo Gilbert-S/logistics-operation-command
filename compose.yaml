@@ -28,6 +28,7 @@ services:
       - .env
     volumes:
       - loc-backend-volume:/app/backend/database/data
+    restart: unless-stopped
 
 
 
@@ -45,3 +46,4 @@ services:
       - caddy-network
     volumes:
       - loc-frontend-volume:/data
+    restart: unless-stopped
