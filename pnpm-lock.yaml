@@ -182,8 +182,8 @@ importers:
         specifier: ^36.1.0
         version: 36.1.0(@ng-icons/core@36.1.0)
       '@spartan-ng/brain':
-        specifier: ^1.8.0
-        version: 1.8.0(@angular/cdk@22.3.0)(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/forms@22.3.0)(clsx@2.1.1)(rxjs@7.8.2)(tailwindcss@4.3.5)(tw-animate-css@1.4.0)
+        specifier: ^1.11.0
+        version: 1.11.0(@angular/cdk@22.3.0)(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/forms@22.3.0)(rxjs@7.8.2)(tailwindcss@4.3.5)(tw-animate-css@1.4.0)
       '@tailwindcss/postcss':
         specifier: ^4.3.5
         version: 4.3.5
@@ -193,9 +193,9 @@ importers:
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
+      cn:
+        specifier: ^0.5.2
+        version: 0.5.2
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
@@ -217,9 +217,6 @@ importers:
       socket.io-client:
         specifier: ^4.8.3
         version: 4.8.4(bufferutil@4.2.0)(supports-color@11.0.0)(utf-8-validate@6.1.0)
-      tailwind-merge:
-        specifier: ^3.7.1
-        version: 3.7.1
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -246,8 +243,8 @@ importers:
         specifier: workspace:*
         version: link:../types
       '@spartan-ng/cli':
-        specifier: ^1.8.0
-        version: 1.8.0(@angular-devkit/core@22.3.0)(@angular-devkit/schematics@22.3.0)(@angular/build@22.3.0)(@angular/compiler@22.3.0)(@babel/traverse@7.29.10)(@zkochan/js-yaml@0.0.7)(chokidar@6.0.0)(debug@4.4.3)(eslint@10.16.0)(rxjs@7.8.2)(supports-color@11.0.0)(tslib@2.9.1)
+        specifier: ^1.11.0
+        version: 1.11.0(@angular-devkit/core@22.3.0)(@angular-devkit/schematics@22.3.0)(@angular/build@22.3.0)(@angular/compiler@22.3.0)(@babel/traverse@7.29.10)(@zkochan/js-yaml@0.0.7)(chokidar@6.0.0)(debug@4.4.3)(eslint@10.16.0)(rxjs@7.8.2)(supports-color@11.0.0)(tslib@2.9.1)
       '@types/leaflet':
         specifier: 'catalog:'
         version: 1.9.23
@@ -2927,14 +2924,13 @@ packages:
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
 
-  '@spartan-ng/brain@1.8.0':
-    resolution: {integrity: sha512-JZUoaWQRHu6PeMiqEF4U9yjij0YrK6tN1iZwzgaTP740uVPkJHdTYv6Ui8+vOrHD3eOxiXNxnb2Q6VDcO+rJ6Q==}
+  '@spartan-ng/brain@1.11.0':
+    resolution: {integrity: sha512-Zm1xSPJEH5VM6FEM5kDGHNURAkZP52BsoeCk5h6pAw7w4JAoXCtLS0xkeq5wg/50i6iTBtmWMJQKZfBM6l3Whw==}
     peerDependencies:
       '@angular/cdk': '>=21.0.0 <23.0.0'
       '@angular/common': '>=21.0.0 <23.0.0'
       '@angular/core': '>=21.0.0 <23.0.0'
       '@angular/forms': '>=21.0.0 <23.0.0'
-      clsx: '>=2.0.0'
       luxon: '>=3.0.0'
       rxjs: '>=6.6.0'
       tailwindcss: '>=4.0.0'
@@ -2943,8 +2939,8 @@ packages:
       luxon:
         optional: true
 
-  '@spartan-ng/cli@1.8.0':
-    resolution: {integrity: sha512-UFbyniNj61unzXPbeg6D+dPz9LMO72nRFZwCUiMaS6HqJ2bifa4dGPicx5t3nTx8/9DdZjiN2Th/+aJ9NTZegA==}
+  '@spartan-ng/cli@1.11.0':
+    resolution: {integrity: sha512-GwMMqZ0pHOQu2Pq1ApDqmn8UByz1fqNc751pJH8DVY5wvb6AFn/ILTNzYunvISMJxP5DdoCxR64eeHG7wdfk6Q==}
     peerDependencies:
       tslib: ^2.3.0
 
@@ -3230,13 +3226,6 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/type-utils@8.72.0':
-    resolution: {integrity: sha512-gEXxmmbSTSOVTC37IYYvremOM31v+UN2W772bJxmVYPhAOPSUxtacyb7wkm1EhkYKU6KzFJsdU44DCV4to0LWw==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/type-utils@8.74.0':
     resolution: {integrity: sha512-CV3Y3la8l3F9ANfxcfpgSSiQgJTe4IeLEoZV4O/gcW86Ugp8X6SKiQ0vm+QegXaRIbbDMokZZSF3A1CgiU/kPw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -3515,10 +3504,6 @@ packages:
     resolution: {integrity: sha512-1pHv8LX9CpKut1Zp4EXey7Z8OfH11ONNH6Dhi2WDUt31VVZFXZzKwXcysBgqSumFCmR+0dqjMK5v5JiFHzi0+g==}
     engines: {node: 20 || >=22}
 
-  balanced-match@4.0.4:
-    resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
-    engines: {node: 18 || 20 || >=22}
-
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
 
@@ -3732,6 +3717,11 @@ packages:
   clsx@2.1.1:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
+
+  cn@0.5.2:
+    resolution: {integrity: sha512-wm10E6iuJ37rALOw3D+3cfaXXZSLNMh2uxpQn3dNICqfJM59yXqgbA9/9Iiz155j5kYNLdK6WreNdW3NQtx3OQ==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   code-block-writer@13.0.3:
     resolution: {integrity: sha512-Oofo0pq3IKnsFtuHqSF7TqBfr71aeyZDVJ0HpmqB7FBM2qEigL0iPONSCZSO9pE9dZTAxANe5XHG9Uy0YMv8cg==}
@@ -4442,10 +4432,6 @@ packages:
 
   ignore@5.3.2:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
-    engines: {node: '>= 4'}
-
-  ignore@7.0.12:
-    resolution: {integrity: sha512-/8UvqAPU9DGTI9k4mxtf49U37Isfwr8Uts96+SBHIkFxPJnHS0Ew4f00sM4Scd8V8EjM0jUNtVDdv1kPdt35lg==}
     engines: {node: '>= 4'}
 
   ignore@7.0.14:
@@ -5529,9 +5515,6 @@ packages:
     peerDependenciesMeta:
       '@eslint/css':
         optional: true
-
-  tailwind-merge@3.7.1:
-    resolution: {integrity: sha512-v7y4BV4FUlO8exj/4M5UXKeoowDiuugVUg3tkMNIyOUCOHy5xp8+5aWQeXCtZ2491sUV1YPsVeM9EveZ6/xuZQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -7890,13 +7873,13 @@ snapshots:
       '@nx/web': 23.3.0(@babel/traverse@7.29.10)(@nx/eslint@23.3.0)(debug@4.4.3)(nx@23.3.0)(supports-color@11.0.0)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       '@schematics/angular': 21.2.14(chokidar@6.0.0)
-      '@typescript-eslint/type-utils': 8.72.0(eslint@10.16.0)(supports-color@11.0.0)(typescript@6.0.3)
+      '@typescript-eslint/type-utils': 8.74.0(eslint@10.16.0)(supports-color@11.0.0)(typescript@6.0.3)
       jsonc-parser: 3.3.1
       magic-string: 0.30.21
       picocolors: 1.1.1
       picomatch: 4.0.4
       rxjs: 7.8.2
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
       '@angular/build': 22.3.0(@angular/compiler-cli@22.3.0)(@angular/compiler@22.3.0)(@angular/core@22.3.0)(@angular/platform-browser@22.3.0)(@types/node@26.6.11)(istanbul-lib-instrument@6.0.3)(jiti@2.7.0)(postcss@8.5.34)(rollup@4.64.6)(supports-color@11.0.0)(tailwindcss@4.3.5)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2)(yaml@2.9.0)
@@ -7907,6 +7890,7 @@ snapshots:
       - '@swc-node/register'
       - '@swc/cli'
       - '@swc/core'
+      - '@typescript/native'
       - '@zkochan/js-yaml'
       - debug
       - eslint
@@ -7918,9 +7902,9 @@ snapshots:
   '@nx/devkit@23.3.0(nx@23.3.0)':
     dependencies:
       ejs: 5.0.1
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       nx: 23.3.0
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.9.1
       yargs-parser: 21.1.1
 
@@ -7929,7 +7913,7 @@ snapshots:
       '@nx/devkit': 23.3.0(nx@23.3.0)
       '@nx/js': 23.3.0(@babel/traverse@7.29.10)(nx@23.3.0)(supports-color@11.0.0)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.9.1
       typescript: 6.0.3
     optionalDependencies:
@@ -7964,13 +7948,13 @@ snapshots:
       chalk: 4.1.2
       columnify: 1.6.0
       detect-port: 2.1.0
-      ignore: 7.0.12
+      ignore: 7.0.14
       js-tokens: 4.0.0
       jsonc-parser: 3.3.1
       npm-run-path: 4.0.1
       picocolors: 1.1.1
       picomatch: 4.0.4
-      semver: 7.8.5
+      semver: 7.8.6
       source-map-support: 0.5.19
       tinyglobby: 0.2.17
       tslib: 2.9.1
@@ -8038,7 +8022,7 @@ snapshots:
       chalk: 4.1.2
       nx: 23.3.0
       picomatch: 4.0.4
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.9.1
       yargs-parser: 21.1.1
     transitivePeerDependencies:
@@ -8384,19 +8368,18 @@ snapshots:
 
   '@socket.io/component-emitter@3.1.2': {}
 
-  '@spartan-ng/brain@1.8.0(@angular/cdk@22.3.0)(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/forms@22.3.0)(clsx@2.1.1)(rxjs@7.8.2)(tailwindcss@4.3.5)(tw-animate-css@1.4.0)':
+  '@spartan-ng/brain@1.11.0(@angular/cdk@22.3.0)(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/forms@22.3.0)(rxjs@7.8.2)(tailwindcss@4.3.5)(tw-animate-css@1.4.0)':
     dependencies:
       '@angular/cdk': 22.3.0(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/forms@22.3.0)(@angular/platform-browser@22.3.0)(rxjs@7.8.2)
       '@angular/common': 22.3.0(@angular/core@22.3.0)(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)
       '@angular/forms': 22.3.0(@angular/common@22.3.0)(@angular/core@22.3.0)(@angular/platform-browser@22.3.0)(rxjs@7.8.2)
-      clsx: 2.1.1
       rxjs: 7.8.2
       tailwindcss: 4.3.5
       tslib: 2.9.1
       tw-animate-css: 1.4.0
 
-  '@spartan-ng/cli@1.8.0(@angular-devkit/core@22.3.0)(@angular-devkit/schematics@22.3.0)(@angular/build@22.3.0)(@angular/compiler@22.3.0)(@babel/traverse@7.29.10)(@zkochan/js-yaml@0.0.7)(chokidar@6.0.0)(debug@4.4.3)(eslint@10.16.0)(rxjs@7.8.2)(supports-color@11.0.0)(tslib@2.9.1)':
+  '@spartan-ng/cli@1.11.0(@angular-devkit/core@22.3.0)(@angular-devkit/schematics@22.3.0)(@angular/build@22.3.0)(@angular/compiler@22.3.0)(@babel/traverse@7.29.10)(@zkochan/js-yaml@0.0.7)(chokidar@6.0.0)(debug@4.4.3)(eslint@10.16.0)(rxjs@7.8.2)(supports-color@11.0.0)(tslib@2.9.1)':
     dependencies:
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)
       '@nx/angular': 23.3.0(@angular-devkit/core@22.3.0)(@angular-devkit/schematics@22.3.0)(@angular/build@22.3.0)(@babel/traverse@7.29.10)(@schematics/angular@21.2.14)(@zkochan/js-yaml@0.0.7)(debug@4.4.3)(eslint@10.16.0)(nx@23.3.0)(rxjs@7.8.2)(supports-color@11.0.0)(typescript@6.0.3)
@@ -8405,6 +8388,7 @@ snapshots:
       '@nx/workspace': 23.3.0
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       '@schematics/angular': 21.2.14(chokidar@6.0.0)
+      cn: 0.5.2
       enquirer: 2.3.6
       jsonc-eslint-parser: 2.4.2
       node-html-parser: 7.1.0
@@ -8413,7 +8397,6 @@ snapshots:
       postcss: 8.5.34
       postcss-selector-parser: 7.1.6
       semver: 7.5.4
-      tailwind-merge: 3.7.1
       ts-morph: 25.0.1
       tslib: 2.9.1
       typescript: 6.0.3
@@ -8435,6 +8418,7 @@ snapshots:
       - '@swc-node/register'
       - '@swc/cli'
       - '@swc/core'
+      - '@typescript/native'
       - '@zkochan/js-yaml'
       - chokidar
       - debug
@@ -8530,7 +8514,7 @@ snapshots:
   '@ts-morph/common@0.26.1':
     dependencies:
       fast-glob: 3.3.3
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       path-browserify: 1.0.1
 
   '@turf/bbox@7.4.0':
@@ -8864,18 +8848,6 @@ snapshots:
   '@typescript-eslint/tsconfig-utils@8.74.0(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
-
-  '@typescript-eslint/type-utils@8.72.0(eslint@10.16.0)(supports-color@11.0.0)(typescript@6.0.3)':
-    dependencies:
-      '@typescript-eslint/types': 8.72.0
-      '@typescript-eslint/typescript-estree': 8.72.0(supports-color@11.0.0)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.72.0(eslint@10.16.0)(supports-color@11.0.0)(typescript@6.0.3)
-      debug: 4.4.3(supports-color@11.0.0)
-      eslint: 10.16.0(jiti@2.7.0)(supports-color@11.0.0)
-      ts-api-utils: 2.5.0(typescript@6.0.3)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/type-utils@8.74.0(eslint@10.16.0)(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
@@ -9272,8 +9244,6 @@ snapshots:
 
   balanced-match@4.0.3: {}
 
-  balanced-match@4.0.4: {}
-
   base64-js@1.5.1: {}
 
   baseline-browser-mapping@2.11.28: {}
@@ -9347,7 +9317,7 @@ snapshots:
 
   brace-expansion@5.0.12:
     dependencies:
-      balanced-match: 4.0.4
+      balanced-match: 4.0.3
 
   braces@3.0.3:
     dependencies:
@@ -9458,6 +9428,8 @@ snapshots:
   clone@1.0.4: {}
 
   clsx@2.1.1: {}
+
+  cn@0.5.2: {}
 
   code-block-writer@13.0.3: {}
 
@@ -10142,8 +10114,6 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.12: {}
-
   ignore@7.0.14: {}
 
   ignore@7.0.6: {}
@@ -10594,7 +10564,7 @@ snapshots:
       lines-and-columns: 2.0.3
       log-symbols: 4.1.0
       mimic-fn: 2.1.0
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       minimist: 1.2.8
       npm-run-path: 4.0.1
       once: 1.4.0
@@ -11339,8 +11309,6 @@ snapshots:
       '@pkgr/core': 0.3.6
 
   tailwind-csstree@0.3.3: {}
-
-  tailwind-merge@3.7.1: {}
 
   tailwindcss@4.3.5: {}
 

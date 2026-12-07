@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 - dependecy updates
 
+### Changed
+- spartan-ng updated to 1.11.0  (ui lib)
+
 
 
 ## [1.5.0] - 2026-12-06
